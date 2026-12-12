@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>桀 · 想象一切 | Jie — Creator</title>
+    <meta
+      name="description"
+      content="桀（Jie），创作者。想象一切。收录个人项目、剧本、图片、视频与随笔。"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Prevent flash of wrong theme
+      (function () {
+        const stored = localStorage.getItem('jie-theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const theme = stored === 'light' || stored === 'dark' ? stored : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+    <script type="module" crossorigin src="/index-C37o5Grx.js"></script>
+    <link rel="stylesheet" crossorigin href="/index-DEJ12U4h.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
